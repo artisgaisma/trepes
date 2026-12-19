@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+:root {
+  --ink: #241c16;
+  --muted: #6b6258;
+  --line: #e4d9c8;
+  --paper: #f4efe6;
+  --panel: #fffdf8;
+  --accent: #9a3412;
+  --oak: #c4a574;
+  --pine: #a67c52;
+  --ok: #1f6b45;
+  --warn: #9a3412;
+  --bad: #8f1d1d;
+  font-family: "Segoe UI", "IBM Plex Sans", Helvetica, sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  height: 100%;
+}
+
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+input[type="number"],
+input[type="range"],
+select {
+  width: 100%;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: #d2c4ae;
+  border-radius: 4px;
+}
+
